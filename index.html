@@ -1,0 +1,23 @@
+
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loja Premium</title>
+<link rel="stylesheet" href="style.css">
+<script src="cart.js"></script>
+</head>
+<body>
+<header class="topo"><h1>Loja Premium</h1>
+<nav><a href="index.html">Home</a><a href="catalogo.html">Produtos</a>
+<a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="checkout.html">Carrinho</a></nav></header>
+
+<section class="banner"><h2>Grandes ofertas hoje!</h2></section>
+
+<section class="destaques">
+<h2>Destaques</h2>
+<div class="grid">
+${''.join([f"<div class='card'><img src='https://via.placeholder.com/300'><h3>Produto {i}</h3><p>Descrição curta.</p><button onclick=location.href='produto.html?id={i}'>Ver</button></div>" for i in range(1,5)])}
+</div>
+</section>
+
+<footer>© 2026 Loja Premium</footer>
+</body></html>
